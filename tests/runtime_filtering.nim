@@ -1,4 +1,5 @@
 import chronicles
+from chronicles/topics_registry import clearTopicsRegistry
 
 logScope:
   topics = "main"
@@ -95,6 +96,12 @@ bar()
 
 echo "> reenabled sinks, same as before"
 setLogEnabled(true)
+
+foo()
+bar()
+
+echo "> clear the topics, nothing should print because the global level is WARN"
+clearTopicsRegistry()
 
 foo()
 bar()

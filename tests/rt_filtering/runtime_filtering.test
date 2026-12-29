@@ -51,6 +51,7 @@ INF from bar                                   topics="main bar"
 > reenabled sinks, same as before
 INF from foo                                   topics="main foo"
 INF from bar                                   topics="main bar"
+> clear the topics, nothing should print because the global level is WARN
 """
 
 runtime_filtering.log="""
