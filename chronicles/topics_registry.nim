@@ -106,6 +106,7 @@ proc clearTopicsRegistry*() =
     for name, topicSinksSettings in mpairs(gTopicStates):
       for topic in mitems(topicSinksSettings[]):
         topic.state.store(Normal)
+        topic.logLevel.store(LogLevel.NONE)
 
 proc registerTopic*(
     name: static string, topic: ptr TopicSettings
